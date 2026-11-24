@@ -33,7 +33,7 @@
 
 Before software development I spent years in logistics, retail and hive management (yes, beekeeping!), including a Commercial Beekeeping qualification. I bring that same reliability and problem-solving instinct to every project, plus a genuine love of learning new things.
 
-I'm looking for my first developer role. I love a challenge, ready to roll up my sleeves, so what have you got for me?
+I'm looking for my first role in software development. If you remember only three things about me: I find solutions (give me something unfamiliar and I'll trace it to the cause). I work well with a team and on my own. I love a new challenge, and I ship it. Ready to roll up my sleeves. What have you got for me?
 
 ## 📫 Get in Touch
 
